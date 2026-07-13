@@ -1,0 +1,42 @@
+{
+  "name": "agencia/api",
+  "description": "MIHSystem API, Sistema de Gestion Comercio Exterior",
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/"
+    }
+  },
+  "require": {
+    "php": "^8.1",
+    "guzzlehttp/guzzle": "^7.8",
+    "phpmailer/phpmailer": "^6.9",
+    "microsoft/microsoft-graph": "^2.46",
+    "phpoffice/phpspreadsheet": "^5.5",
+    "illuminate/database": "^10.0",
+    "illuminate/events": "^10.0",
+    "nikic/fast-route": "^1.3"
+  },
+  "require-dev": {
+    "vlucas/phpdotenv": "^5.6",
+    "league/flysystem-ftp": "^3.31",
+    "phpunit/phpunit": "^9.5",
+    "phpstan/phpstan": "^2.2",
+    "squizlabs/php_codesniffer": "^4.0",
+    "phpmd/phpmd": "^2.15"
+  },
+  "authors": [
+    {
+      "name": "Martin Pereira",
+      "email": "mpereira@mih.cl"
+    }
+  ],
+  "config": {
+    "platform": {
+      "php": "8.1"
+    },
+    "allow-plugins": {
+      "php-http/discovery": true,
+      "tbachert/spi": true
+    }
+  }
+}

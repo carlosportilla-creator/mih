@@ -1,0 +1,31 @@
+{
+  "module": "fpgravamenes",
+  "version": "v2-eloquent-fastroute",
+  "endpoints": {
+    "index": {
+      "method": "GET",
+      "avg_response_time_ms": null,
+      "n_plus_one_queries": false,
+      "notes": "Eager loading implementado con 'usuarioRel'."
+    },
+    "show": {
+      "method": "GET",
+      "avg_response_time_ms": null,
+      "n_plus_one_queries": false
+    },
+    "create": {
+      "method": "POST",
+      "avg_response_time_ms": null,
+      "security": "Usuario extraído del JWT de forma segura."
+    },
+    "update": {
+      "method": "POST",
+      "avg_response_time_ms": null
+    },
+    "delete": {
+      "method": "DELETE",
+      "avg_response_time_ms": null
+    }
+  },
+  "notes": "Migración completada. Consultas seguras mediante Eloquent ORM."
+}

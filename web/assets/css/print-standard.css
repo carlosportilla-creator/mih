@@ -1,0 +1,61 @@
+/* 
+ * Archivo: print-standard.css
+ * Estilos estandarizados para exportación a PDF (Liquidaciones, Notas de Cobro, etc.)
+ */
+
+#base {
+    background-color: #ffffff !important;
+    padding: 20px !important;
+    color: #000000 !important;
+    font-family: Arial, sans-serif !important;
+}
+
+#base * {
+    border-color: #000000 !important;
+    color: #000000 !important;
+}
+
+#base th, #base td {
+    border: 1px solid #000000 !important;
+    padding: 6px !important;
+    font-size: 10px !important;
+    vertical-align: middle !important;
+}
+
+#base .card {
+    border: 1px solid #000000 !important;
+    margin-bottom: 15px !important;
+    border-radius: 0 !important;
+}
+
+#base .card-header {
+    background-color: #f8f9fa !important;
+    border-bottom: 1px solid #000000 !important;
+    padding: 8px 12px !important;
+}
+
+#base h4, #base h6 {
+    font-weight: bold !important;
+    text-transform: uppercase !important;
+    margin-bottom: 0 !important;
+}
+
+#base .table-responsive {
+    overflow: visible !important;
+}
+
+#base .bg-light {
+    background-color: #f8f9fa !important;
+}
+
+#base .fw-bold {
+    font-weight: bold !important;
+}
+
+#base .text-end {
+    text-align: right !important;
+}
+
+#base .text-center {
+    text-align: center !important;
+}

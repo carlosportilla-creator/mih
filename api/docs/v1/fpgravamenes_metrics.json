@@ -1,0 +1,29 @@
+{
+  "module": "fpgravamenes",
+  "version": "v1-legacy",
+  "endpoints": {
+    "index": {
+      "method": "GET",
+      "avg_response_time_ms": null,
+      "n_plus_one_queries": true
+    },
+    "show": {
+      "method": "GET",
+      "avg_response_time_ms": null,
+      "n_plus_one_queries": false
+    },
+    "create": {
+      "method": "POST",
+      "avg_response_time_ms": null
+    },
+    "update": {
+      "method": "PUT",
+      "avg_response_time_ms": null
+    },
+    "delete": {
+      "method": "DELETE",
+      "avg_response_time_ms": null
+    }
+  },
+  "notes": "Línea base documentada antes de la migración a Eloquent/FastRoute."
+}

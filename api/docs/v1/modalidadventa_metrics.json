@@ -1,0 +1,14 @@
+{
+  "module": "ModalidadVenta",
+  "version": "v1",
+  "status": "legacy",
+  "endpoints": 6,
+  "has_eloquent": false,
+  "has_fastroute": false,
+  "known_issues": [
+    "Retorno inconsistente en update (devuelve string en vez de JSON array).",
+    "Uso directo de $_POST.",
+    "Uso de $stmt -= null que puede fallar en PHP 8.x.",
+    "HTML hardcodeado en indexselect."
+  ]
+}

@@ -1,0 +1,580 @@
+{
+  "rutas": [
+    {
+      "Naves": {
+        "nombre_ruta": "Naves",
+        "icono": "fa-solid fa-ship",
+        "ref": "naves",
+        "datos": [
+          {
+            "nombre": "Obtener Naves",
+            "ref": "obtener-naves",
+            "descripcion": "Obtiene listado de naves disponibles en base de datos",
+            "metodo": "GET",
+            "url": "/naves",
+            "parametros": [],
+            "ejemplo_url": "/naves",
+            "ejemplo_respuesta": [
+              {
+                "id": 1,
+                "codigo": 200,
+                "nombre": "nave Uno",
+                "tipo": 9,
+                "fecha": "2022-10-03 07:34:38",
+                "usuario": 1,
+                "nombretipo": "Tipo nave 7788"
+              },
+              {
+                "id": 2,
+                "codigo": 300,
+                "nombre": "nave Dos",
+                "tipo": 9,
+                "fecha": "2022-10-03 07:34:52",
+                "usuario": 1,
+                "nombretipo": "Tipo nave 7788"
+              }
+            ]
+          },
+          {
+            "nombre": "Obtener Nave por ID",
+            "ref": "obtener-naves-id",
+            "descripcion": "Obtiene nave por ID",
+            "metodo": "GET",
+            "url": "/naves/{id}",
+            "parametros": [],
+            "ejemplo_url": "/naves/1",
+            "ejemplo_respuesta": {
+              "status": 200,
+              "detalle": [
+                {
+                  "id": 1,
+                  "codigo": 200,
+                  "nombre": "nave Uno",
+                  "tipo": 9,
+                  "fecha": "2022-10-03 07:34:38",
+                  "usuario": 1,
+                  "estado": 1
+                }
+              ]
+            }
+          },
+          {
+            "nombre": "Crear Naves",
+            "ref": "crear-naves",
+            "descripcion": "Permite crear naves en base de datos",
+            "metodo": "POST",
+            "url": "/naves",
+            "parametros": [
+              {
+                "nm_parametro": "codigo",
+                "tipo_parametro": "FORM",
+                "tipo_dato": "numerico",
+                "observacion": "ID de la nave a crear"
+              },
+              {
+                "nm_parametro": "nombre",
+                "tipo_parametro": "FORM",
+                "tipo_dato": "texto",
+                "observacion": "Nombre de la nave"
+              },
+              {
+                "nm_parametro": "tipo",
+                "tipo_parametro": "FORM",
+                "tipo_dato": "numerico",
+                "observacion": "Tipo de nave"
+              },
+              {
+                "nm_parametro": "usuario",
+                "tipo_parametro": "FORM",
+                "tipo_dato": "numerico",
+                "observacion": "ID usuario que crea la nave"
+              }
+            ],
+            "ejemplo_url": "/naves",
+            "ejemplo_respuesta": {
+              "status": 200,
+              "detalle": "Registro exitoso, su nave ha sido creada"
+            }
+          },
+          {
+            "nombre": "Eliminar Nave",
+            "ref": "eliminar-naves",
+            "descripcion": "Permite eliminar una nave",
+            "metodo": "DEL",
+            "url": "/naves/{id}",
+            "parametros": [],
+            "ejemplo_url": "/naves/123",
+            "ejemplo_respuesta": {
+              "status": 200,
+              "detalle": "Se ha borrado su nave con exito"
+            }
+          },
+          {
+            "nombre": "Actualizar Nave",
+            "ref": "actualizar-naves",
+            "descripcion": "Permite actualizar datos de una nave",
+            "metodo": "PUT",
+            "url": "/naves/{id}",
+            "parametros": [
+              {
+                "nm_parametro": "codigo",
+                "tipo_parametro": "FORM",
+                "tipo_dato": "numerico",
+                "observacion": "ID de la nave a crear"
+              },
+              {
+                "nm_parametro": "nombre",
+                "tipo_parametro": "FORM",
+                "tipo_dato": "texto",
+                "observacion": "Nombre de la nave"
+              },
+              {
+                "nm_parametro": "tipo",
+                "tipo_parametro": "FORM",
+                "tipo_dato": "numerico",
+                "observacion": "Tipo de nave"
+              }
+            ],
+            "ejemplo_url": "/naves/123",
+            "ejemplo_respuesta": {
+              "status": 200,
+              "detalle": "Registro exitoso, datos actualizados"
+            }
+          }
+        ]
+      },
+      "Naves Tipo": {
+        "nombre_ruta": "Naves Tipo",
+        "icono": "fa-solid fa-anchor",
+        "ref": "naves-tipo",
+        "datos": [
+          {
+            "nombre": "Obtener Tipos Naves",
+            "ref": "obtener-tipos-naves",
+            "descripcion": "Obtiene listado de tipos de naves disponibles en base de datos",
+            "metodo": "GET",
+            "url": "/naves-tipo",
+            "parametros": [],
+            "ejemplo_url": "/naves-tipo",
+            "ejemplo_respuesta": [
+              {
+                "id": 1,
+                "nombre": "Tipo Nave Uno 1",
+                "usuario": 1,
+                "fecha": "2022-10-03 07:14:32",
+                "estado": 1
+              },
+              {
+                "id": 6,
+                "nombre": "Tipo Nave Seis",
+                "usuario": 1,
+                "fecha": "2022-10-03 08:12:48",
+                "estado": 1
+              },
+              {
+                "id": 9,
+                "nombre": "Tipo nave 7788",
+                "usuario": 1,
+                "fecha": "2022-10-03 07:12:30",
+                "estado": 1
+              }
+            ]
+          },
+          {
+            "nombre": "Obtener Tipo Nave por ID",
+            "ref": "obtener-tipos-naves-id",
+            "descripcion": "Obtiene tipo de nave por ID",
+            "metodo": "GET",
+            "url": "/naves-tipo/{id}",
+            "parametros": [],
+            "ejemplo_url": "/naves-tipo/1",
+            "ejemplo_respuesta": {
+              "status": 200,
+              "detalle": [
+                {
+                  "id": 1,
+                  "nombre": "Tipo Nave Uno 1",
+                  "usuario": 1,
+                  "fecha": "2022-10-03 07:14:32",
+                  "estado": 1
+                }
+              ]
+            }
+          },
+          {
+            "nombre": "Crear Tipos Naves",
+            "ref": "crear-tipos-naves",
+            "descripcion": "Permite crear tipos de naves en base de datos",
+            "metodo": "POST",
+            "url": "/naves-tipo",
+            "parametros": [
+              {
+                "nm_parametro": "nombre",
+                "tipo_parametro": "FORM",
+                "tipo_dato": "texto",
+                "observacion": "Nombre del tipo de nave"
+              },
+              {
+                "nm_parametro": "usuario",
+                "tipo_parametro": "FORM",
+                "tipo_dato": "numerico",
+                "observacion": "ID usuario que crea el tipo de nave"
+              }
+            ],
+            "ejemplo_url": "/naves-tipo",
+            "ejemplo_respuesta": {
+              "status": 200,
+              "detalle": "Registro exitoso, su Tipo Nave ha sido creada"
+            }
+          },
+          {
+            "nombre": "Eliminar Tipo Nave",
+            "ref": "eliminar-tipo-naves",
+            "descripcion": "Permite eliminar un tipo de nave",
+            "metodo": "DEL",
+            "url": "/naves-tipo/{id}",
+            "parametros": [],
+            "ejemplo_url": "/naves-tipo/3",
+            "ejemplo_respuesta": {
+              "status": 200,
+              "detalle": "Se ha borrado su tipo nave con exito"
+            }
+          },
+          {
+            "nombre": "Actualizar Tipo Nave",
+            "ref": "actualizar-tipo-naves",
+            "descripcion": "Permite actualizar datos de un tipo de nave",
+            "metodo": "PUT",
+            "url": "/naves-tipo/{id}",
+            "parametros": [
+              {
+                "nm_parametro": "nombre",
+                "tipo_parametro": "FORM",
+                "tipo_dato": "texto",
+                "observacion": "Nombre del tipo de nave"
+              }
+            ],
+            "ejemplo_url": "/naves-tipo/6",
+            "ejemplo_respuesta": {
+              "status": 200,
+              "detalle": "Registro exitoso, su tipo de nave ha sido actualizado"
+            }
+          }
+        ]
+      },
+      "Roles Usuarios": {
+        "nombre_ruta": "Roles Usuarios",
+        "icono": "fa-solid fa-address-book",
+        "ref": "roles-usuarios",
+        "datos": [
+          {
+            "nombre": "Obtener Roles Usuarios",
+            "ref": "obtener-roles-usuarios",
+            "descripcion": "Obtiene listado de roles de usuarios disponibles en base de datos",
+            "metodo": "GET",
+            "url": "/roles",
+            "parametros": [],
+            "ejemplo_url": "/roles",
+            "ejemplo_respuesta": [
+              {
+                "id": 5,
+                "nombre": "Rol 5",
+                "usuario": 1,
+                "fecha": "2022-10-03 18:23:23",
+                "estado": 1
+              },
+              {
+                "id": 6,
+                "nombre": "Rol 6",
+                "usuario": 1,
+                "fecha": "2022-10-03 18:20:01",
+                "estado": 1
+              }
+            ]
+          },
+          {
+            "nombre": "Obtener Rol Usuario por ID",
+            "ref": "obtener-rol-usuario-id",
+            "descripcion": "Obtiene rol de usuario por ID",
+            "metodo": "GET",
+            "url": "/roles/{id}",
+            "parametros": [],
+            "ejemplo_url": "/roles/1",
+            "ejemplo_respuesta": {
+              "status": 200,
+              "detalle": [
+                {
+                  "id": 5,
+                  "nombre": "Rol 5",
+                  "usuario": 1,
+                  "fecha": "2022-10-03 18:23:23",
+                  "estado": 1
+                }
+              ]
+            }
+          },
+          {
+            "nombre": "Crear Rol Usuario",
+            "ref": "crear-rol-usuario",
+            "descripcion": "Permite crear un rol de usuario en base de datos",
+            "metodo": "POST",
+            "url": "/roles",
+            "parametros": [
+              {
+                "nm_parametro": "nombre",
+                "tipo_parametro": "FORM",
+                "tipo_dato": "texto",
+                "observacion": "Nombre del rol de usuario"
+              },
+              {
+                "nm_parametro": "usuario",
+                "tipo_parametro": "FORM",
+                "tipo_dato": "numerico",
+                "observacion": "ID usuario que crea el registro"
+              }
+            ],
+            "ejemplo_url": "/roles",
+            "ejemplo_respuesta": {
+              "status": 200,
+              "detalle": "Registro exitoso, su rol de usuario ha sido creado"
+            }
+          },
+          {
+            "nombre": "Eliminar Rol Usuario",
+            "ref": "eliminar-rol-usuario",
+            "descripcion": "Permite eliminar un rol de usuario",
+            "metodo": "DEL",
+            "url": "/roles/{id}",
+            "parametros": [],
+            "ejemplo_url": "/roles/4",
+            "ejemplo_respuesta": {
+              "status": 200,
+              "detalle": "Se ha borrado su Rol con exito"
+            }
+          },
+          {
+            "nombre": "Actualizar Rol Usuario",
+            "ref": "actualizar-rol-usuario",
+            "descripcion": "Permite actualizar datos de un rol de usuario",
+            "metodo": "PUT",
+            "url": "/roles/{id}",
+            "parametros": [
+              {
+                "nm_parametro": "nombre",
+                "tipo_parametro": "FORM",
+                "tipo_dato": "texto",
+                "observacion": "Nombre del rol de usuario"
+              }
+            ],
+            "ejemplo_url": "/roles/9",
+            "ejemplo_respuesta": {
+              "status": 200,
+              "detalle": "Registro exitoso, su ROL ha sido actualizado"
+            }
+          }
+        ]
+      },
+      "Usuarios": {
+        "nombre_ruta": "Usuarios",
+        "icono": "fa-solid fa-user",
+        "ref": "usuarios",
+        "datos": [
+          {
+            "nombre": "Login",
+            "ref": "login-usuario",
+            "descripcion": "Permite realizar el login de un usuario",
+            "metodo": "POST",
+            "url": "/login",
+            "parametros": [
+              {
+                "nm_parametro": "usuario",
+                "tipo_parametro": "FORM",
+                "tipo_dato": "texto",
+                "observacion": "Login del usuario"
+              },
+              {
+                "nm_parametro": "pass",
+                "tipo_parametro": "FORM",
+                "tipo_dato": "texto",
+                "observacion": "Password del usuario"
+              }
+            ],
+            "ejemplo_url": "/login",
+            "ejemplo_respuesta": {
+              "token": "eyasdasfasfa.oaisfuaoisfoasfhafs.-o18461o2rugfaKJFH18237",
+              "usuario": "usuario@pruebas.cl",
+              "nombre": "Usuario 1",
+              "rol": 1
+            }
+          },
+          {
+            "nombre": "Modificar password usuario",
+            "ref": "password-usuario",
+            "descripcion": "Permite modificar la password de un usuario, al cual se le envia un correo con la nueva password",
+            "metodo": "POST",
+            "url": "/usuariosnp",
+            "parametros": [
+              {
+                "nm_parametro": "correo",
+                "tipo_parametro": "FORM",
+                "tipo_dato": "texto",
+                "observacion": "Correo del usuario"
+              }
+            ],
+            "ejemplo_url": "/usuariosnp",
+            "ejemplo_respuesta": {
+              "status": 200,
+              "detalle": "OK"
+            }
+          },
+          {
+            "nombre": "Obtener Usuarios",
+            "ref": "obtener-usuarios",
+            "descripcion": "Obtiene listado de usuarios disponibles en base de datos",
+            "metodo": "GET",
+            "url": "/usuarios",
+            "parametros": [],
+            "ejemplo_url": "/usuarios",
+            "ejemplo_respuesta": [
+              {
+                "id": 5,
+                "nombre": "Usuario 1",
+                "usuario": 1,
+                "rol": 1,
+                "tipo": 3,
+                "estado": 1,
+                "fecha": "2022-10-03 18:23:23",
+                "nombrerol": "Rol 1"
+              },
+              {
+                "id": 6,
+                "nombre": "Usuario 20",
+                "usuario": 2,
+                "rol": 4,
+                "tipo": 2,
+                "estado": 1,
+                "fecha": "2022-10-03 18:20:01",
+                "nombrerol": "Rol 4"
+              }
+            ]
+          },
+          {
+            "nombre": "Obtener Usuario por ID",
+            "ref": "obtener-usuario-id",
+            "descripcion": "Obtiene usuario por ID",
+            "metodo": "GET",
+            "url": "/usuarios/{id}",
+            "parametros": [],
+            "ejemplo_url": "/usuarios/1",
+            "ejemplo_respuesta": [
+              {
+                "id": 5,
+                "nombre": "Usuario 1",
+                "usuario": 1,
+                "rol": 1,
+                "tipo": 3,
+                "estado": 1,
+                "fecha": "2022-10-03 18:23:23"
+              }
+            ]
+          },
+          {
+            "nombre": "Crear Usuario",
+            "ref": "crear-usuario",
+            "descripcion": "Permite crear un usuario en base de datos",
+            "metodo": "POST",
+            "url": "/usuarios",
+            "parametros": [
+              {
+                "nm_parametro": "nombre",
+                "tipo_parametro": "FORM",
+                "tipo_dato": "texto",
+                "observacion": "Nombre del usuario"
+              },
+              {
+                "nm_parametro": "correo",
+                "tipo_parametro": "FORM",
+                "tipo_dato": "texto",
+                "observacion": "Correo electronico del usuario"
+              },
+              {
+                "nm_parametro": "pass1",
+                "tipo_parametro": "FORM",
+                "tipo_dato": "texto",
+                "observacion": "Password del usuario"
+              },
+              {
+                "nm_parametro": "rol",
+                "tipo_parametro": "FORM",
+                "tipo_dato": "numerico",
+                "observacion": "ID del rol del usuario"
+              },
+              {
+                "nm_parametro": "tipo",
+                "tipo_parametro": "FORM",
+                "tipo_dato": "numerico",
+                "observacion": "ID del tipo de usuario"
+              }
+            ],
+            "ejemplo_url": "/usuarios",
+            "ejemplo_respuesta": {
+              "status": 200,
+              "detalle": "Registro exitoso, el usuario ha sido creado"
+            }
+          },
+          {
+            "nombre": "Eliminar Usuario",
+            "ref": "eliminar-usuario",
+            "descripcion": "Permite eliminar un usuario",
+            "metodo": "DEL",
+            "url": "/usuarios/{id}",
+            "parametros": [],
+            "ejemplo_url": "/usuarios/4",
+            "ejemplo_respuesta": {
+              "status": 200,
+              "detalle": "Se ha borrado su Usuario con exito"
+            }
+          },
+          {
+            "nombre": "Actualizar Usuario",
+            "ref": "actualizar-usuario",
+            "descripcion": "Permite actualizar datos de un usuario",
+            "metodo": "PUT",
+            "url": "/usuarios/{id}",
+            "parametros": [
+              {
+                "nm_parametro": "nombre",
+                "tipo_parametro": "FORM",
+                "tipo_dato": "texto",
+                "observacion": "Nombre del usuario"
+              },
+              {
+                "nm_parametro": "correo",
+                "tipo_parametro": "FORM",
+                "tipo_dato": "texto",
+                "observacion": "Correo electronico del usuario"
+              },
+              {
+                "nm_parametro": "rol",
+                "tipo_parametro": "FORM",
+                "tipo_dato": "numerico",
+                "observacion": "ID del rol del usuario"
+              },
+              {
+                "nm_parametro": "tipo",
+                "tipo_parametro": "FORM",
+                "tipo_dato": "numerico",
+                "observacion": "ID del tipo de usuario"
+              }
+            ],
+            "ejemplo_url": "/usuarios/3",
+            "ejemplo_respuesta": {
+              "status": 200,
+              "detalle": "Registro exitoso, su Usuario ha sido actualizado"
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

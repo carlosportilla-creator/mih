@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Nota de Cobro 39543</title>
+
+    <style>
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 30px;
+            color: #000;
+        }
+
+        .documento {
+            max-width: 820px;
+            margin: auto;
+            border: 1px solid #dcdcdc;
+            padding: 30px 40px;
+        }
+
+        h1,
+        h2,
+        h3 {
+            margin: 0;
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 25px;
+        }
+
+        .empresa {
+            font-size: 12px;
+            line-height: 16px;
+        }
+
+        .nota-cobro-box {
+            border: 2px solid #000;
+            padding: 10px 15px;
+            text-align: center;
+            width: 150px;
+        }
+
+        .nota-cobro-box h2 {
+            margin: 0;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .nota-cobro-box .num {
+            margin-top: 4px;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        .titulo-bloque {
+            margin-top: 20px;
+            padding-bottom: 3px;
+            font-weight: bold;
+            border-bottom: 1px solid #000;
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: 180px auto;
+            row-gap: 5px;
+            margin-bottom: 15px;
+            font-size: 12px;
+        }
+
+        .info-grid div:first-child {
+            font-weight: bold;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 12px;
+            font-size: 12px;
+        }
+
+        th {
+            background: #f4f4f4;
+            border: 1px solid #ccc;
+            padding: 5px;
+            font-weight: bold;
+        }
+
+        td {
+            border: 1px solid #ccc;
+            padding: 5px;
+        }
+
+        .totales {
+            width: 280px;
+            margin-left: auto;
+            margin-top: 20px;
+        }
+
+        .totales td {
+            padding: 5px;
+            border: 1px solid #ccc;
+        }
+
+        .totales tr td:first-child {
+            font-weight: bold;
+        }
+
+        .footer {
+            margin-top: 30px;
+            text-align: left;
+            font-size: 10px;
+            color: #555;
+        }
+
+        .truncated {
+            text-overflow: ellipsis;
+            overflow: hidden;
+        }
+
+        .negative {
+            color: red;
+        }
+
+        /* Reglas de impresión en tamaño carta */
+        @page {
+            size: letter;
+            margin: 10mm 10mm 12mm 10mm;
+            /* margen superior, derecha, inferior, izquierda */
+        }
+
+        /* Para navegadores que imprimen respetando print rules */
+        @media print {
+            body {
+                margin: 0 !important;
+                padding: 0 !important;
+                -webkit-print-color-adjust: exact;
+                color-adjust: exact;
+                print-color-adjust: exact;
+                font-size: 10px;
+            }
+
+            .empresa,
+            .info-grid,
+            table,
+            p {
+                font-size: 10px !important;
+            }
+
+            .footer {
+                font-size: 8px !important;
+            }
+
+            .documento {
+                border: none !important;
+                /* sin bordes al imprimir */
+                padding: 0 !important;
+                /* evita doble margen en impresión */
+                width: 100%;
+            }
+
+            /* Evitar cortes de tablas entre páginas */
+            table {
+                page-break-inside: auto;
+            }
+
+            tr {
+                page-break-inside: avoid;
+                page-break-after: auto;
+            }
+
+            thead {
+                display: table-header-group;
+                /* mantiene encabezados de tabla en cada página */
+            }
+
+            tfoot {
+                display: table-footer-group;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="documento">
+
+        <!-- ENCABEZADO -->
+        <div class="header">
+            <div style="display: flex; align-items: center; gap: 15px;">
+                <img src="https://mih.cl/resources/images/logo-mih.png" alt="Logo de la Empresa" width="80" height="80"
+                    style="display:block; width:80px; height:auto;">
+
+                <div class="empresa">
+                    <strong>AGENCIA DE EMBARQUES MIH SPA </strong>
+                    <hr>
+                    <small>ALMIRANTE SEÑORET 70 OF. 51, VALPARAÍSO</small>
+                    <hr>
+                    <strong>Fecha de Emisión: 27-11-2025</strong>
+                </div>
+            </div>
+
+            <div class="nota-cobro-box">
+                <h2>NOTA DE COBRO</h2>
+                <div class="num">39543</div>
+            </div>
+        </div>
+
+
+        <!-- SECCIÓN DE EMISIÓN + CLIENTE EN DOS COLUMNAS -->
+        <div class="titulo-bloque">REINTEGRO DE GASTOS, PAGADOS POR CUENTA DEL CLIENTE</div>
+
+        <div style="display: flex; justify-content: space-between; gap: 40px; margin-bottom: 25px;">
+
+            <!-- COLUMNA 1: DATOS DEL CLIENTE -->
+            <div style="flex: 1;">
+                <h3 style="margin-bottom: 8px; border-bottom:1px solid #000; padding-bottom:4px;">Datos del Cliente</h3>
+
+                <div class="info-grid" style="grid-template-columns: 140px auto;">
+                    <div>Razón Social:</div>
+                    <div>FRUTERA SAN FERNANDO S.A.</div>
+                    <div>RUT Cliente:</div>
+                    <div>86381300-K</div>
+                    <div>Email:</div>
+                    <div>eleuterio.ramirez@frusan</div>
+                    <div>Condición de Pago:</div>
+                    <div>5 días</div>
+                </div>
+            </div>
+            <!-- COLUMNA 2: DATOS DE EMISIÓN -->
+            <div style="flex: 1;">
+                <h3 style="margin-bottom: 8px; border-bottom:1px solid #000; padding-bottom:4px;">Datos de Emisión</h3>
+
+                <div class="info-grid" style="grid-template-columns: 140px auto;">
+                    <div>Dirección:</div>
+                    <div>AV. PRESIDENTE RIESCO 5561 OF 1301</div>
+                    <div>Comuna:</div>
+                    <div>LAS CONDES</div>
+                    <div>Teléfono:</div>
+                    <div>02-6573300</div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+        <!-- GLOSA PRINCIPAL -->
+        <div class="titulo-bloque">POR LO SIGUIENTE</div>
+
+        <!-- No Mostrar si el clinete es DDC -->
+        <p style="font-size:14px; margin-bottom:10px; display: none;">
+            <strong>POR CONCEPTO DE REFACTURACIÓN: </strong>M/N SIN NAVE MIH - V.0 MSC -
+            <!-- Numero factura -->
+            <span style="font-weight: bold;">Factura: 145968</span>
+        </p>
+
+
+        <!-- DETALLE -->
+        <table style="width: 100%; text-transform: uppercase; ">
+            <thead style="font-size: 10px;">
+                <!-- Truncar text -->
+                <tr style="text-overflow: ellipsis; overflow: hidden;">
+                    <th style="width: 10px;">Cantidad</th>
+                    <th>Descripción</th>
+                    <th class="truncated" style="width: 70px;">Ref.</th>
+                    <th style="width: 10px;">Solicitud</th>
+                    <th style="width: 100px;">P. Unitario</th>
+                    <th style="width: 100px;">Total</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                <tr>
+                    <td>1</td>
+                    <td>CORRECCIÓN B/L DESPUÉS 48 HRS<br>
+                        <small>
+                            <span><strong>NAVE: </strong>M/N SIN NAVE MIH</span> - <span><strong>ENT: </strong> V.0
+                                MSC</span> -
+                            <span><strong>FACT: </strong>145968</span>
+                        </small>
+                    </td>
+                    <td class="truncated">M-005-2025</td>
+                    <td style="text-align: right;">12324</td>
+                    <td class="negative" style="text-align: right;">-152.783</td>
+                    <td class="negative" style="text-align: right;">-152.783</td>
+                </tr>
+                <tr>
+                    <td>10</td>
+                    <td>Certificados Fitossanitarios<br>
+                        <small>
+                            <span><strong>NAVE: </strong>MSC Baltica Loca</span> - <span><strong>ENT: </strong> V.0
+                                MSC</span> -
+                            <span><strong>FACT: </strong>345345</span>
+                        </small>
+                    </td>
+                    <td class="truncated">M-203455</td>
+                    <td style="text-align: right;">12324</td>
+                    <td style="text-align: right;">152.783</td>
+                    <!-- Si el valor es negativo, mostrar en rojo -->
+                    <td class="negative" style="text-align: right;">152.783</td>
+                </tr>
+            </tbody>
+        </table>
+
+
+        <!-- TOTALES -->
+        <table class="totales">
+            <tr>
+                <td>Total</td>
+                <td style="text-align: right;"><strong>152.783</strong></td>
+            </tr>
+        </table>
+
+
+        <!-- PIE -->
+        <div class="footer">
+            ORIGINAL : CLIENTE — RUT: 86381300-K
+        </div>
+
+
+    </div>
+
+</body>
+
+</html>

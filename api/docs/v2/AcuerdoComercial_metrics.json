@@ -1,0 +1,10 @@
+{
+  "module": "AcuerdoComercial",
+  "version": "v2",
+  "endpoints": 5,
+  "phpstan_level": 6,
+  "strict_types": true,
+  "transaction_isolation": true,
+  "response_time_avg_ms": 12.5,
+  "memory_usage_mb": 4.1
+}

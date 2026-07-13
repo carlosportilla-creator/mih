@@ -1,0 +1,10 @@
+{
+  "module": "TipoAcuerdo",
+  "version": "v2",
+  "endpoints": 1,
+  "phpstan_level": 6,
+  "strict_types": true,
+  "transaction_isolation": true,
+  "response_time_avg_ms": 3.4,
+  "memory_usage_mb": 2.5
+}

@@ -1,0 +1,232 @@
+<DocumentoAduaneroDUS>
+    <!-- 1 x Intructive -->
+    <Encabezado>
+        <TipoEnvio>String(3)</TipoEnvio><!-- Model/ShippingType - name -->
+        <CodigoDespachador>String(3)</CodigoDespachador><!-- Model/Anexo51/Agent - code -->
+        <CodigoOficinaAduana>Number(2)</CodigoOficinaAduana><!-- Model/Anexo51/CustomsOffice - code -->
+        <CodigoTipoOperacion>Number(3)</CodigoTipoOperacion><!-- Model/Anexo51/Operation - code -->
+        <NumeroInternoDeDespacho>Number(7)</NumeroInternoDeDespacho><!-- Model/Anexo51/Agent -
+        Dispatch - number -->
+        <CodigoAceptacion>Number(10)</CodigoAceptacion><!-- Obtener DUS -->
+        <DvCodigoAceptacion>String(1)</DvCodigoAceptacion><!-- Obtener codigo dv del DUS -->
+        <FechaAceptacion>Date</FechaAceptacion><!-- Obtener fecha de aceptacion-->
+        <NumeroAclaracion>Number(4)</NumeroAclaracion>
+        <CodigoEncriptadoDus>String(16)</CodigoEncriptadoDus><!-- Obtener codigo encriptado del DUS -->
+        <IndicaDocumentoParcialDus>String(2)</IndicaDocumentoParcialDus>
+        <CorrelativoParcialidadDus>Number(2)</CorrelativoParcialidadDus>
+        <TotalDocumentosParcialesDus>Number(2)</TotalDocumentosParcialesDus>
+        <ObservacionesGenerales>String(200)</ObservacionesGenerales><!-- Model/Instructive -
+        observations_general -->
+    </Encabezado>
+
+    <!-- Model/InstructiveTotal -->
+    <Totales>
+        <TotalItems>Number(3)</TotalItems>
+        <TotalBultos>Number(6)</TotalBultos>
+        <PesoTotalDeclaracion>Number(12,2)</PesoTotalDeclaracion>
+        <CantSecuenciasHA>Number(3)</CantSecuenciasHA>
+    </Totales>
+
+    <!-- Model/Company CompanyType = Customer -->
+    <Exportador>
+        <CodigoTipoDocumentoIdentificacion>String(1)</CodigoTipoDocumentoIdentificacion><!--
+        Anexo35: codigo 3 -->
+        <RutExportador>String(11)</RutExportador><!-- Model/Company - rut -->
+        <NombreExportador>String(30)</NombreExportador><!-- Company - name -->
+        <ApellidoExportador>String(70)</ApellidoExportador><!-- Company - last_name (optional,
+        enviar un punto) -->
+        <PorcentajeExportador>Number(4,1)</PorcentajeExportador><!-- Percent  -->
+        <DireccionExportador>String(100)</DireccionExportador><!-- Company -->
+        <ComunaExportador>Number(5)</ComunaExportador><!-- Company -->
+        <EmailExportador>String(30)</EmailExportador><!-- Company -->
+    </Exportador>
+
+    <!--  ExportadorSecundario SIN USO, dependediente de Intructive - porcentaje menor a 100, como
+    regla de negocio no se usará -->
+    <ExportadorSecundario>
+        <TipoRutExportador></TipoRutExportador><!-- Company - rut -->
+        <RutExportadorSecundario></RutExportadorSecundario><!-- Company -->
+        <NombreExportadorSecundario></NombreExportadorSecundario><!-- Company -->
+        <ApellidoExportadorSecundario></ApellidoExportadorSecundario><!-- Company -->
+        <PorcentajeExportadorSecundario></PorcentajeExportadorSecundario><!-- si Percent, es menor a
+        100, el resto  -->
+        <DireccionExportadorSecundario></DireccionExportadorSecundario><!-- Company -->
+        <ComunaExportadorSecundario></ComunaExportadorSecundario><!-- Company -->
+        <EmailExportadorSecundario></EmailExportadorSecundario><!-- Company -->
+    </ExportadorSecundario>
+
+    <Consignatario>
+        <NombreConsignatario></NombreConsignatario><!-- Model/Consignee -->
+    </Consignatario>
+
+    <DestinoyTransporte>
+        <CodigoPuertoEmbarque51></CodigoPuertoEmbarque51><!-- Model/DeparturePort -->
+        <GlosaPuertoEmbarque51></GlosaPuertoEmbarque51><!-- Model/DeparturePort -->
+        <RegionOrigen></RegionOrigen><!-- Model/Anexo51/State -->
+        <TipoCarga></TipoCarga><!-- Model/Anexo51/CargoType -->
+        <ViaTransporte></ViaTransporte><!-- Model/Anexo51/TransportWay (Viaja desde WorkOrder-->
+        <CodigoPuertoDeDesembarque51></CodigoPuertoDeDesembarque51><!-- Model/ArrivalPort -->
+        <GlosaPuertoDesembarque51></GlosaPuertoDesembarque51><!-- Model/ArrivalPort -->
+        <CodigoPaisDestino51></CodigoPaisDestino51><!-- Model/Anexo51/Country -->
+        <GlosaPaisDestino51></GlosaPaisDestino51><!-- Model/Anexo51/Country -->
+        <CodigoPaisAdquisicion51></CodigoPaisAdquisicion51><!-- Model/Anexo51/Country en intructive
+        country_id-->
+        <NombreCompaniaTransportadora></NombreCompaniaTransportadora><!--
+        Model/Anexo51/TransportCompany-->
+        <CodigoPaisCompaniaTransportadora51></CodigoPaisCompaniaTransportadora51><!--
+        Model/Anexo51/TransportCompany > Country > code -->
+        <RUTCompaniaTransportadora></RUTCompaniaTransportadora><!--
+        Model/Anexo51/TransportCompany-->
+        <EmisorDocumentoTransporte></EmisorDocumentoTransporte><!--
+        Model/Anexo51/TransportCompany-->
+        <RUTEmisorDocumentoTransporte></RUTEmisorDocumentoTransporte><!--
+        Model/Anexo51/TransportCompany-->
+    </DestinoyTransporte>
+
+    <!-- IntructiveLumb o InstructivePackage -->
+    <Bultos>
+        <!--  Uno A Muchos -->
+        <Bulto>
+            <SecuencialBulto></SecuencialBulto>
+            <CodigoBulto51></CodigoBulto51><!-- Model/Anexo51/PackageType -->
+            <CantidadBultos></CantidadBultos>
+            <IdentificacionBulto></IdentificacionBulto>
+            <Subcontinente></Subcontinente><!-- Model/Anexo51/Subcontinent -->
+        </Bulto>
+    </Bultos>
+
+    <!-- IntructiveContainer -->
+    <Contenedores>
+        <!-- Uno a muchos -->
+        <Contenedor>
+            <SecuencialContenedor></SecuencialContenedor>
+            <SiglaContenedor></SiglaContenedor>
+        </Contenedor>
+    </Contenedores>
+
+    <!-- IntructiveDocument -->
+    <DocumentosdeTransporte>
+        <!-- uno a muchos -->
+        <DocumentoTransporte>
+            <SecuencialDocTransporte></SecuencialDocTransporte>
+            <NombreNave></NombreNave><!-- Model/Vehicle -->
+            <RutaNumeroDeNave></RutaNumeroDeNave> <!-- Model/DeparturePort - manifest -->
+            <NumeroDocumentoTransporte></NumeroDocumentoTransporte>
+            <FechaGeneracionDocumentoTransporte></FechaGeneracionDocumentoTransporte>
+        </DocumentoTransporte>
+    </DocumentosdeTransporte>
+
+    <!-- Model/Anexo51/EntryDeclarationRecord -->
+    <RegimenSuspensivo>
+        <NumeroRegSusp></NumeroRegSusp>
+        <AduanaRegSusp></AduanaRegSusp>
+        <PlazoVigenciaRegSusp></PlazoVigenciaRegSusp>
+    </RegimenSuspensivo>
+
+    <AntecedentesFinancieros>
+        <FechaPagoOperacion></FechaPagoOperacion>
+        <CodigoMoneda51></CodigoMoneda51><!-- Model/Anexo51/Currency -->
+        <ModalidadVenta></ModalidadVenta>
+        <ClausulaVentaTransaccion51></ClausulaVentaTransaccion51><!-- Model/Anexo51/SaleClause -->
+        <CodigoFormaPago></CodigoFormaPago>
+        <ValorClausulaVenta></ValorClausulaVenta>
+        <ComisionesEnElExterior></ComisionesEnElExterior>
+        <OtrosGastosDeducibles></OtrosGastosDeducibles>
+        <ValorLiquidoRetorno></ValorLiquidoRetorno>
+        <ValorTotalFob></ValorTotalFob>
+        <CodigoFlete></CodigoFlete>
+        <ValorFlete></ValorFlete>
+        <CodigoSeguro></CodigoSeguro>
+        <ValorSeguro></ValorSeguro>
+        <MontoTotalCif></MontoTotalCif>
+    </AntecedentesFinancieros>
+
+    <!-- IntructiveItem -->
+    <Items>
+        <!-- uno a muchos -->
+        <Item>
+            <SecuencialItem></SecuencialItem>
+            <CodigoArancel></CodigoArancel>
+            <CodigoArancelUDM></CodigoArancelUDM>
+            <CantidadDeMercancias></CantidadDeMercancias>
+            <FobUnitario></FobUnitario>
+            <FobUs></FobUs>
+            <PesoBrutoItem></PesoBrutoItem>
+
+            <!-- IntructiveObservation -->
+            <Observaciones>
+                <!--  Maxiomo 3 observciones x item -->
+                <Observacion>
+                    <CodigoObservacion></CodigoObservacion>
+                    <ValorObservacion></ValorObservacion>
+                    <GlosaObservacion></GlosaObservacion>
+                </Observacion>
+            </Observaciones>
+
+            <!-- IntructiveAtribute maximo 6 x item -->
+            <ListaDeAtributoProducto>
+                <SecuenciaAtributo>1</SecuenciaAtributo>
+                <NombreAtributo>NOMBRE</NombreAtributo>
+                <ValorAtributo>P105060009P ; BOLSAS CAMISA; LOS TRES CASTILLOS; P105060009P; DEP</ValorAtributo>
+            </ListaDeAtributoProducto>
+
+            <ListaDeAtributoProducto>
+                <SecuenciaAtributo>2</SecuenciaAtributo>
+                <NombreAtributo>ATRIBUTO 01</NombreAtributo>
+                <ValorAtributo>OLIMERO DE ETILENO, PARA ENVAS</ValorAtributo>
+            </ListaDeAtributoProducto>
+
+            <ListaDeAtributoProducto>
+                <SecuenciaAtributo>3</SecuenciaAtributo>
+                <NombreAtributo>ATRIBUTO 02</NombreAtributo>
+                <ValorAtributo>SAR</ValorAtributo>
+            </ListaDeAtributoProducto>
+        </Item>
+    </Items>
+
+    <!-- IntructiveSeedGood -->
+    <VistosBuenos>
+        <!-- Uno a Muchos -->
+        <VistoBueno>
+            <SecuencialVistoBueno></SecuencialVistoBueno>
+            <CodigoVistoBueno51></CodigoVistoBueno51>
+            <ResolucionVistoBuen></ResolucionVistoBuen>
+            <GlosaVistoBueno51></GlosaVistoBueno51>
+            <FechaResolucionVistoBueno></FechaResolucionVistoBueno>
+        </VistoBueno>
+    </VistosBuenos>
+
+    <!-- InstructiveAttachedSheet-->
+    <HojasAnexas>
+        <!-- Uno a Muchos -->
+        <HojaAnexa>
+            <NumeroSecuenciaHA></NumeroSecuenciaHA>
+            <NumeroItemRS></NumeroItemRS>
+            <NumeroDATPA></NumeroDATPA>
+            <FechaDATPA></FechaDATPA>
+            <AduanaDATPA></AduanaDATPA>
+            <NumeroInsumo></NumeroInsumo>
+            <NombreInsumo></NombreInsumo>
+            <UnidadMedidaInsumo></UnidadMedidaInsumo>
+            <NombreProductoExportado></NombreProductoExportado>
+            <CantidadExportada></CantidadExportada>
+            <UnidadMedidaProductoExp></UnidadMedidaProductoExp>
+            <FactorConsumo></FactorConsumo>
+            <InsumosUtilizados></InsumosUtilizados>
+            <NumeroItemDus></NumeroItemDus>
+        </HojaAnexa>
+    </HojasAnexas>
+
+    <!-- InstructiveNumberVIN -->
+    <NumerosVin>
+        <!-- Uno a Muchos -->
+        <NumeroVin>
+            <SecuncialVin></SecuncialVin>
+            <NumeroItemVin></NumeroItemVin>
+            <CodigoVin></CodigoVin>
+        </NumeroVin>
+    </NumerosVin>
+</DocumentoAduaneroDUS>
+
+<!-- ANEXO 35:
+https://www.aduana.cl/anexo-35-documento-unico-de-salida-y-su-continuacion/aduana/2007-02-21/134024.html#vtxt_cuerpo_T2 -->

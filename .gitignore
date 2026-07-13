@@ -1,0 +1,31 @@
+# --- Entornos Locales ---
+/api/.env
+/web/.env
+
+# --- Dependencias ---
+/api/vendor/
+/web/vendor/
+composer.phar
+
+# --- Respaldos y Base de Datos ---
+*.sql
+*.sql.gz
+/import_log.txt
+/import_log_cmd.txt
+/import_mysql.php
+/repair_mysql.php
+/check_process.php
+/check_rows.php
+/check_tables.php
+/test_ping.php
+/test_shell.php
+
+# --- Temporal y Debug ---
+/web/includes/debug_menu.txt
+/api/scratch/
+
+# --- Editores e Historial ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

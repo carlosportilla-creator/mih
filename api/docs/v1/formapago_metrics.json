@@ -1,0 +1,14 @@
+{
+  "module": "Forma Pago",
+  "version": "1.0",
+  "files": [
+    "controlador/Formapago.php",
+    "modelo/formapago.modelo.php"
+  ],
+  "technical_debt": {
+    "sql_injection_risk": "Low (PDO bindParam used)",
+    "hardcoded_responses": true,
+    "missing_strict_types": true,
+    "inconsistent_returns": true
+  }
+}

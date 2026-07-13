@@ -1,0 +1,28 @@
+parameters:
+    # Analizar solo la carpeta app/ con estándares modernos
+    paths:
+        - app/
+
+    # Excluir código legacy
+    excludePaths:
+        - controlador/
+        - modelo/
+        - vendor/
+
+    # Nivel de análisis (0-9, donde 9 es más estricto)
+    level: 6
+
+    # Configuraciones específicas
+    # (Configuraciones heredadas removidas para compatibilidad con PHPStan 2.0)
+    scanDirectories:
+        - utils/
+
+    # Configuración para archivos PHP
+    fileExtensions:
+        - php
+
+    # Cache para mejor performance
+    tmpDir: tmp/phpstan
+
+    # Configuración de tipos
+    treatPhpDocTypesAsCertain: false

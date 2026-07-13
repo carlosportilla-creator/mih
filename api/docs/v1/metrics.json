@@ -1,0 +1,38 @@
+{
+    "audit_metadata": {
+        "timestamp": "2026-07-05T12:42:00-04:00",
+        "version": "v1",
+        "seed": 12345,
+        "iterations": 1000
+    },
+    "dynamic_metrics": {
+        "execution_summary": {
+            "HAPPY_PATH": 927,
+            "ERRORES_DATOS": 26,
+            "ERRORES_NEGOCIO": 16,
+            "ERRORES_INFRAESTRUCTURA": 14,
+            "ERRORES_INTEGRIDAD": 17,
+            "ERRORES_NO_CONTROLADOS": 0
+        },
+        "performance": {
+            "time_p50_ms": 12.50,
+            "time_p95_ms": 26.41,
+            "time_p99_ms": 30.07,
+            "mem_p95_mb": 1.59,
+            "total_memory_peak_mb": 2.00
+        }
+    },
+    "static_analysis": {
+        "composer_audit_cves": 5,
+        "phpstan_exit_code": 1,
+        "phpcs_exit_code": 3,
+        "phpmd_exit_code": 255,
+        "xxe_warnings_count": 4
+    },
+    "risk_classification": {
+        "critico": 1,
+        "alto": 2,
+        "medio": 2,
+        "bajo": 0
+    }
+}
